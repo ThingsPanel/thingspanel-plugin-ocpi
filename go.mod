@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/ocpi
+module github.com/ThingsPanel/thingspanel-plugin-ocpi
 
 go 1.22
 
